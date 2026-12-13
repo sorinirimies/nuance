@@ -4,7 +4,7 @@
 ![nushell](https://img.shields.io/badge/nushell-%E2%89%A50.101-4E9A06)
 ![themes](https://img.shields.io/badge/themes-72-cba6f7)
 ![styles](https://img.shields.io/badge/prompt%20styles-50-89b4fa)
-![license](https://img.shields.io/badge/license-MIT-green)
+![license](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue)
 ![ci](https://github.com/sorinirimies/nuance/actions/workflows/ci.yml/badge.svg)
 [![Audit](https://github.com/sorinirimies/nuance/actions/workflows/security.yml/badge.svg)](https://github.com/sorinirimies/nuance/actions/workflows/security.yml)
 [![Fuzz](https://github.com/sorinirimies/nuance/actions/workflows/fuzz.yml/badge.svg)](https://github.com/sorinirimies/nuance/actions/workflows/fuzz.yml)
@@ -362,5 +362,5 @@ See [CHANGELOG.md](CHANGELOG.md) (generated with
 
 ## License
 
-MIT. Theme palettes adapted from open-source colour schemes are credited in
+Licensed under MIT OR Apache-2.0; see [LICENSE](LICENSE) and [LICENSE-APACHE](LICENSE-APACHE). Theme palettes adapted from open-source colour schemes are credited in
 [THIRD_PARTY.md](THIRD_PARTY.md).
