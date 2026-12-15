@@ -4,6 +4,39 @@ All notable changes to this project are documented here. It is generated from
 [Conventional Commits](https://www.conventionalcommits.org) by
 [git-cliff](https://git-cliff.org) — do not edit it by hand.
 
+## [0.11.4](https://github.com/sorinirimies/nuance/compare/v0.11.3...v0.11.4) — 2026-12-15
+
+### 📦 Dependencies
+
+- Nightly cargo update 2026-12-14 ([`d92b30c`](https://github.com/sorinirimies/nuance/commit/d92b30cc36fc4616bc7575b4849de86de7478828))
+- Nightly cargo update 2026-12-11 ([`1fd0402`](https://github.com/sorinirimies/nuance/commit/1fd04026b138c4f02c0e4fc135ee2282b50e94e3))
+- Nightly cargo update 2026-12-10 ([`8ce5681`](https://github.com/sorinirimies/nuance/commit/8ce56817196bcc05dfaad85b89f2e95be23d13b3))
+- Nightly cargo update 2026-12-09 ([`83e0201`](https://github.com/sorinirimies/nuance/commit/83e0201c9983617a5fa7854a72363b2c6b0c5369))
+- Nightly cargo update 2026-12-05 ([`c2d087f`](https://github.com/sorinirimies/nuance/commit/c2d087ffb032b0be52503d2e4baaee8db7fd50f5))
+- Nightly cargo update 2026-12-04 ([`3ec1f82`](https://github.com/sorinirimies/nuance/commit/3ec1f823092f2836f80ef8c012e3e79c1dd1b9ae))
+- Nightly cargo update 2026-12-02 ([`6f741bf`](https://github.com/sorinirimies/nuance/commit/6f741bf71596e0f6baf9d64511edbbe42455f402))
+- Nightly cargo update 2026-12-01 ([`f3bbfdc`](https://github.com/sorinirimies/nuance/commit/f3bbfdc443c988be4cc9d95c96276e6b8320d1e3))
+- Nightly cargo update 2026-11-27 ([`67aad3f`](https://github.com/sorinirimies/nuance/commit/67aad3f124b2194ae488452984e12a97c6817ac2))
+- Nightly cargo update 2026-11-26 ([`d51626e`](https://github.com/sorinirimies/nuance/commit/d51626e0d0182ac21d48ecf2e2cc30aa7a7bb0aa))
+- Nightly cargo update 2026-11-24 ([`f0639ee`](https://github.com/sorinirimies/nuance/commit/f0639eee38c56380ccb758a3a8dc7ba3d8af72ef))
+- Nightly cargo update 2026-11-18 ([`2fd0db8`](https://github.com/sorinirimies/nuance/commit/2fd0db82a8526202d1c7c1ee2c8b3d3749eb7235))
+- Nightly cargo update 2026-11-17 ([`ed6bda6`](https://github.com/sorinirimies/nuance/commit/ed6bda63cfa15001eb4039cadef4bed4bb38bd49))
+- Nightly cargo update 2026-11-14 ([`76356ce`](https://github.com/sorinirimies/nuance/commit/76356ce89fa21d1614b639f0195f5d90d3cd6172))
+- Nightly cargo update 2026-11-13 ([`74aaf5b`](https://github.com/sorinirimies/nuance/commit/74aaf5b850fd56ba33e87d4b190a43374f0d87b8))
+- Nightly cargo update 2026-11-12 ([`87e9c6d`](https://github.com/sorinirimies/nuance/commit/87e9c6d15238660e0c779b62e751c195692aca74))
+- Nightly cargo update 2026-11-11 ([`93be212`](https://github.com/sorinirimies/nuance/commit/93be2126827b8e58a00a4c4657dc674be298c7c4))
+- Nightly cargo update 2026-11-10 ([`3042cf2`](https://github.com/sorinirimies/nuance/commit/3042cf2fcdbac91995b77ba8479f5b5a5abbc29b))
+- Nightly cargo update 2026-11-09 ([`543956f`](https://github.com/sorinirimies/nuance/commit/543956f159ddc788f2f1dfcd3df4efd994217331))
+
+### 🔄 CI and release
+
+- Bump softprops/action-gh-release from 2 to 3 (#4) ([`f625d1b`](https://github.com/sorinirimies/nuance/commit/f625d1b35b97dfa55ae9862dad47a9764def74a3))
+- Fix workflow parity tests for the Codeberg mirror; deps: serde_json 1.0.157 ([`d2a6245`](https://github.com/sorinirimies/nuance/commit/d2a6245c7437cd5c24c2dc8d808e75a4a5f3e011))
+- Skip the Git LFS pre-push check when mirroring to Codeberg ([`f4b3931`](https://github.com/sorinirimies/nuance/commit/f4b393170960c906b8c44155df799629ca4b7906))
+- Mirror the default branch and tags to Codeberg ([`46121ee`](https://github.com/sorinirimies/nuance/commit/46121ee46eaf47eaf646cc21040afd9cd3ff76e5))
+- Move the nightly failure notice into scripts/ci/notify_failure.nu ([`d566aff`](https://github.com/sorinirimies/nuance/commit/d566aff583e3cfefccba84718e4bff6e69084cb6))
+- Open an issue when the nightly fails; fix header comment ([`8bcd91b`](https://github.com/sorinirimies/nuance/commit/8bcd91b3550ed8cb1bb5be1ca1cf1846a9f9adf1))
+
 ## [0.11.3](https://github.com/sorinirimies/nuance/compare/v0.11.2...v0.11.3) — 2026-11-09
 
 ### 🐛 Bug fixes
