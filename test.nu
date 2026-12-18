@@ -841,11 +841,14 @@ if $e2e_ok and (which tmux | is-not-empty) and (which script | is-not-empty) {
     let e2e = (mktemp -d)
     let inner = $"nu -n -c 'source ($nuance_file); nuance terminal full --session; sleep 1sec'"
     let tmux_cmd = $"tmux -L nuance-e2e -f /dev/null new-session \"($inner)\""
-    let env_pre = $"env -u ZELLIJ -u STY TERM=xterm-256color NUANCE_CONFIG_DIR=($e2e)"
+    # Pass arguments directly: embedding the nested quotes in `sh -c` breaks
+    # on the inner command and can make script overwrite the prompt source.
+    let config = $"NUANCE_CONFIG_DIR=($e2e)"
+    let capture = ($e2e | path join "out")
     if $nu.os-info.name == "macos" {
-        ^sh -c $"($env_pre) script -q ($e2e)/out ($tmux_cmd) </dev/null >/dev/null 2>&1" | complete | ignore
+        "" | ^env -u ZELLIJ -u STY TERM=xterm-256color $config script -q $capture tmux -L nuance-e2e -f /dev/null new-session $inner | complete | ignore
     } else {
-        ^sh -c $"($env_pre) script -qec '($tmux_cmd)' ($e2e)/out </dev/null >/dev/null 2>&1" | complete | ignore
+        "" | ^env -u ZELLIJ -u STY TERM=xterm-256color $config script -qec $tmux_cmd $capture | complete | ignore
     }
     ^tmux -L nuance-e2e kill-server | complete | ignore
     let outer = (try { open --raw ($e2e | path join "out") | decode utf-8 } catch { "" })
